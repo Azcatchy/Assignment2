@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Community Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>VR Community Registration</h1>
+            <p class="subtitle">Create an account to join discussions, share setups, and explore VR experiences</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="register.html" class="active" aria-current="page">Register</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Create Your Account</h2>
+                <p>
+                    Fill out the form below to register for the Virtual Reality community.
+                    All fields are required.
+                </p>
+
+                <form id="entry-form" class="register-form" method="post">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" minlength="3" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" minlength="8" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-type">User type</label>
+                        <select id="user-type" name="user_type" required>
+                            <option value="">Select a user type</option>
+                            <option value="vr-enthusiast">VR Enthusiast</option>
+                            <option value="developer">3D / VR Developer</option>
+                            <option value="educator">Educator or Researcher</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                        <label for="terms">
+                            I accept the Terms of Use (I agree to respect community guidelines and use the platform responsibly).
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit">Save details</button>
+                        <button type="button" id="clear-table">Clear saved data</button>
+                    </div>
+                </form>
+            </section>
+
+            <section>
+                <h2>Saved Registrations</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Registered members</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-field="name">Name</th>
+                                <th scope="col" data-field="email">Email address</th>
+                                <th scope="col" data-field="username">Username</th>
+                                <th scope="col" data-field="password">Password</th>
+                                <th scope="col" data-field="user_type">User type</th>
+                                <th scope="col" data-field="terms">Accept Terms of Use</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-rows"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - Virtual Reality Presentation</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const clearBtn = document.querySelector("#clear-table");
+            if (clearBtn) {
+                clearBtn.addEventListener("click", () => {
+                    window.location.reload();
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
