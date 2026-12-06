@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Community Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>VR Community Registration</h1>
+            <p class="subtitle">Create an account to join discussions, share setups, and explore VR experiences</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="register.html" class="active" aria-current="page">Register</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Create Your Account</h2>
+                <p>
+                    Fill out the form below to register for the Virtual Reality community.
+                    All fields are required.
+                </p>
+
+                <form class="register-form" action="https://httpbin.org/post" method="post">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" minlength="3" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" minlength="8" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-type">User type</label>
+                        <select id="user-type" name="user_type" required>
+                            <option value="">Select a user type</option>
+                            <option value="vr-enthusiast">VR Enthusiast</option>
+                            <option value="developer">3D / VR Developer</option>
+                            <option value="educator">Educator or Researcher</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                        <label for="terms">
+                            I accept the Terms of Use (I agree to respect community guidelines and use the platform responsibly).
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit">Register</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - Virtual Reality Presentation</p>
+        </footer>
+    </div>
+
+</body>
+</html>
