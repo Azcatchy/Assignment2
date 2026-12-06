@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered Users</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Registered Users</h1>
+            <p class="subtitle">View or clear saved registration entries</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="registered.html" class="active" aria-current="page">Registered</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Saved Registrations</h2>
+
+                <div class="form-actions">
+                    <button type="button" id="clear-table">Clear saved data</button>
+                </div>
+
+                <p id="table-status" role="status"></p>
+
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Registered members</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-field="name">Name</th>
+                                <th scope="col" data-field="email">Email address</th>
+                                <th scope="col" data-field="username">Username</th>
+                                <th scope="col" data-field="password">Password</th>
+                                <th scope="col" data-field="user_type">User type</th>
+                                <th scope="col" data-field="terms">Accept Terms of Use</th>
+                                <th scope="col" data-field="source">Source</th>
+                                <th scope="col" data-field="submittedAt">Submitted at (UTC)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-rows"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - Virtual Reality Presentation</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const clearBtn = document.querySelector("#clear-table");
+            if (clearBtn) {
+                clearBtn.addEventListener("click", () => {
+                    window.location.reload();
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
